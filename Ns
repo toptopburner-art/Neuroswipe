@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuraSwipe AI - The Post-Skimming Paradigm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="images/skull-logo.png" alt="NeuraSwipe Skull" class="skull-logo">
+                <span class="logo-text">NeuraSwipe AI</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">THE SKIMMER IS OBSOLETE. <span class="red-text">ARE YOU?</span></h1>
+            <p class="hero-subtitle">NeuraSwipe AI generates not just cards, but credibility. Move from a 5% success rate to over 92%.</p>
+            <div class="cta-buttons">
+                <button class="btn-primary" onclick="showRegister()">GET STARTED</button>
+                <button class="btn-secondary" onclick="scrollToFeatures()">LEARN MORE</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">THE <span class="red-text">REVOLUTION</span> IN DIGITAL ACQUISITION</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>ZERO-SKIM INFRASTRUCTURE</h3>
+                    <p>No more skimmers, shimmers, or sniffers. Pure digital execution with no physical footprint.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>EMV BYPASS TECHNOLOGY</h3>
+                    <p>Renders chip-and-PIN irrelevant. Transactions process as "card present" every time.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>DYNAMIC GEO-LOCATION</h3>
+                    <p>Every profile is tied to real geographic data with matching IP and carrier information.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>AI-GENERATED BURNER PROFILES</h3>
+                    <p>Each persona self-destructs after use, leaving no long-term patterns for detection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">HOW <span class="red-text">NEURASWIPE AI</span> WORKS</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>PROFILE SYNTHESIS</h3>
+                    <p>Our AI creates complete financial personas with perfect behavioral histories.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>DYNAMIC CARD GENERATION</h3>
+                    <p>DCNE technology generates valid, one-time-use card numbers aligned with each profile.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>BEHAVIORAL MIRRORING</h3>
+                    <p>Real-time transaction simulation creates perfect behavioral cloaking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">FREQUENTLY <span class="red-text">ASKED QUESTIONS</span></h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        Is this a law enforcement sting?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We operate on zero-knowledge principles. No personal information is collected, and your identity is protected by cryptographic security.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        What are the withdrawal limits?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Your limit is dictated by profile plausibility, not arbitrary restrictions. With robust personas, your potential is effectively limitless.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        Why is the access fee 0.5 ETH?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>The price reflects unprecedented ROI potential, massive computational infrastructure costs, and exclusive community access that ensures operational security.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>BETA ACCESS REGISTRATION</h2>
+            <p class="modal-subtitle">Access requires invitation code from existing members</p>
+            <form id="registerForm" class="register-form">
+                <input type="text" placeholder="Username" required>
+                <input type="password" placeholder="Password" required>
+                <input type="text" placeholder="Invitation Code (Required)" required>
+                <button type="submit" class="btn-primary">REQUEST ACCESS</button>
+            </form>
+            <p class="disclaimer">All registrations are subject to verification. No refunds.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 NeuraSwipe AI. All capabilities claimed are for research and demonstration purposes only.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
